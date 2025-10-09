@@ -93,7 +93,7 @@ h1 {
     background-color: #118ab2;
     color: #ffffff;
 }
-.done {
+.ready {
     background-color: #06d6a0;
     color: #ffffff;
 }
@@ -117,7 +117,7 @@ h1 {
 .ready-group .task-item {
     border-left: 6px solid #06d6a0;
 }
-.trasher-group .task-item {
+.trash-group .task-item {
     border-left: 6px solid #ef476f;
 }
 
@@ -139,7 +139,7 @@ h1 {
     padding: 10%;
     border-radius: 10%;
 }
-.trasher-group {
+.trash-group {
 
     background-color: #ef476f80;
     padding: 10%;

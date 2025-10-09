@@ -1,10 +1,10 @@
 import {createElement} from "../framework/render.js";
 
 
-function createTaskListComponentTemplate() {
+function createTaskListComponentTemplate(taskType, groupName) {
     return (
-        `<div class="backlog-group">
-            <h3 class="group-title backlog">Бэклог</h3>
+        `<div class="${taskType}-group">
+            <h3 class="group-title ${taskType}">${groupName}</h3>
             <ul class="task-list"></ul>
         </div>`
     );
@@ -13,8 +13,12 @@ function createTaskListComponentTemplate() {
 
 export default class TaskListComponent {
 
+    constructor(taskType, groupName) {
+        this.taskType = taskType;
+        this.groupName = groupName;
+    }
     getTemplate() {
-        return createTaskListComponentTemplate();
+        return createTaskListComponentTemplate(this.taskType, this.groupName);
     }
 
 

@@ -1,37 +1,24 @@
 
-
+import {RenderPosition, render} from "./framework/render.js";
 import HeaderView from "./view/header-component.js";
-import TaskFormComponent from "./view/task-form-component.js";
-import TaskBoardComponent from "./view/task-board-component.js";
-import TaskListComponent from "./view/task-list-component.js";
-import TaskComponent from "./view/task-component.js";
-import {render, RenderPosition} from "./framework/render.js";
+import TaskFormView from "./view/task-form-component.js";
+import TaskBoardPresenter from "./presenter/task-board-presenter.js";
+import TaskModel from "./model/task-model.js";
+import CleanButtonView from "./view/clean-button-component.js";
 
 
-
+const taskModel = new TaskModel();
 const bodyContainer= document.querySelector('.body');
 const mainContainer= document.querySelector('.main-container');
 
-
-
 render(new HeaderView(), bodyContainer, RenderPosition.AFTERBEGIN);
-render(new TaskFormComponent(), mainContainer, RenderPosition.AFTERBEGIN);
-render(new TaskBoardComponent(), mainContainer, RenderPosition.BEFOREEND);
+render(new TaskFormView(), mainContainer, RenderPosition.AFTERBEGIN);
 
-const taskBoardContainer = document.querySelector('.task-groups');
+const taskBoardPresenter = new TaskBoardPresenter(mainContainer, taskModel);
+taskBoardPresenter.init();
 
+const taskBoardChildren = mainContainer.children[mainContainer.children.length - 1];
 
-let currentTaskGroup;
-let currentTaskList;
+const trashTaskGroup = taskBoardChildren.children[taskBoardChildren.children.length - 1];
 
-let groupCount = 0
-while(groupCount < 4){
-    render(new TaskListComponent(), taskBoardContainer, RenderPosition.BEFOREEND);
-    currentTaskGroup = taskBoardContainer.children[groupCount];
-    currentTaskList = currentTaskGroup.children[currentTaskGroup.children.length-1];
-    for(let j = 0; j < 3; j++){
-        render(new TaskComponent(), currentTaskList);
-    }
-    groupCount++;
-
-}
+render(new CleanButtonView(), trashTaskGroup, RenderPosition.BEFOREEND);

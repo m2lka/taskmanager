@@ -1,17 +1,21 @@
 import {createElement} from "../framework/render.js";
 
 
-function createTaskComponentTemplate() {
+function createTaskComponentTemplate(task) {
     return (
-        `<li class="task-item">Название задачи</li>`
+        `<li id="${task.id}" class="task-item">${task.title}</li>`
     );
 }
 
 
 export default class TaskComponent {
 
+    constructor(task) {
+        this.task = task;
+    }
+
     getTemplate() {
-        return createTaskComponentTemplate();
+        return createTaskComponentTemplate(this.task);
     }
 
 
