@@ -1,10 +1,11 @@
 
-import {RenderPosition, render} from "./framework/render.js";
+
 import HeaderView from "./view/header-component.js";
 import TaskFormComponent from "./view/task-form-component.js";
 import TaskBoardComponent from "./view/task-board-component.js";
 import TaskListComponent from "./view/task-list-component.js";
 import TaskComponent from "./view/task-component.js";
+import {render, RenderPosition} from "./framework/render.js";
 
 
 

@@ -1,4 +1,4 @@
-import {createElement} from "../../../Todo-list-hw_3/src/framework/render.js";
+import {createElement} from "../framework/render.js";
 
 
 function createTaskComponentTemplate() {
