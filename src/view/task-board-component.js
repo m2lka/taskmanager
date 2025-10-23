@@ -8,7 +8,7 @@ function createTaskBoardComponentTemplate() {
 }
 
 
-export default class TaskBoardView extends AbstractComponent{
+export default class TaskBoardComponent extends AbstractComponent{
     get template() {
         return createTaskBoardComponentTemplate();
     }

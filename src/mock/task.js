@@ -24,17 +24,17 @@ export const tasks = [
         title: "Приготовить ужин",
         status: "in-progress"
     },
-    // {
-    //     id: "6",
-    //     title: "Купить коврик для мыши",
-    //     status: "ready"
-    // },
-    //
-    // {
-    //     id: "8",
-    //     title: "Заплатить налоги",
-    //     status: "ready"
-    // },
+    {
+        id: "6",
+        title: "Купить коврик для мыши",
+        status: "ready"
+    },
+
+    {
+        id: "8",
+        title: "Заплатить налоги",
+        status: "ready"
+    },
 
     {
         id: "10",

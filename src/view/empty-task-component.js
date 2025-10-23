@@ -8,7 +8,7 @@ function createEmptyTaskComponentTemplate() {
 }
 
 
-export default class EmptyTaskView extends AbstractComponent {
+export default class EmptyTaskComponent extends AbstractComponent {
 
 
     get template() {

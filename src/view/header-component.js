@@ -10,7 +10,7 @@ function createHeaderComponentTemplate() {
 }
 
 
-export default class HeaderView extends AbstractComponent {
+export default class HeaderComponent extends AbstractComponent {
     get template() {
         return createHeaderComponentTemplate();
     }

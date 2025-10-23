@@ -11,7 +11,7 @@ function createTaskListComponentTemplate(taskType, groupName) {
 }
 
 
-export default class TaskListView extends AbstractComponent{
+export default class TaskListComponent extends AbstractComponent{
 
     constructor(taskType, groupName) {
         super();

@@ -16,8 +16,20 @@ function createTaskFormComponentTemplate() {
 }
 
 
-export default class TaskFormView extends AbstractComponent {
+export default class TaskFormComponent extends AbstractComponent {
+    #handleClick = null;
+    constructor(onClick) {
+        super();
+        this.#handleClick = onClick;
+        this.element.addEventListener('submit', this.#clickHandler)
+    }
+
     get template() {
         return createTaskFormComponentTemplate();
+    }
+
+    #clickHandler = (evt) => {
+        evt.preventDefault();
+        this.#handleClick();
     }
 }

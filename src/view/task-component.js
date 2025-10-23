@@ -8,7 +8,7 @@ function createTaskComponentTemplate(task) {
 }
 
 
-export default class TaskView extends AbstractComponent {
+export default class TaskComponent extends AbstractComponent {
 
     constructor(task) {
         super();
