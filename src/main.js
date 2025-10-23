@@ -21,4 +21,3 @@ const taskBoardChildren = mainContainer.children[mainContainer.children.length -
 
 const trashTaskGroup = taskBoardChildren.children[taskBoardChildren.children.length - 1];
 
-render(new CleanButtonView(), trashTaskGroup, RenderPosition.BEFOREEND);
