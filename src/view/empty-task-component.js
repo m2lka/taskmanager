@@ -3,7 +3,7 @@ import {AbstractComponent} from "../framework/view/abstract-component.js";
 
 function createEmptyTaskComponentTemplate() {
     return (
-        `<li class="empty-task">Перетащите карточку</li>`
+        `<li class="empty-task">Здесь пока пусто</li>`
     );
 }
 
