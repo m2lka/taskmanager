@@ -28,6 +28,17 @@ export default class TaskModel {
         return newTask;
     }
 
+    updateTaskStatus(taskId, newStatus, preferId){
+        const task = this.tasks.find(task => task.id === taskId);
+        this.#boardTasks = this.tasks.filter(task => task.id !== taskId);
+        if(task){
+            const currentId = this.tasks.findIndex(task => task.id === preferId);
+            this.#boardTasks.splice(currentId,0, task);
+            task.status = newStatus;
+            this._notifyObserver();
+        }
+    }
+
     removeTasks(trashTasks){
         this.tasks = this.tasks.filter(task =>
             !trashTasks.some(trash => trash.id === task.id && trash.title === task.title));
