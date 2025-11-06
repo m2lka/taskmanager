@@ -5,9 +5,12 @@ import TaskFormView from "./view/task-form-component.js";
 import TaskBoardPresenter from "./presenter/task-board-presenter.js";
 import TaskModel from "./model/task-model.js";
 import CleanButtonView from "./view/clean-button-component.js";
+import TasksApiService from "./tasks-api-service.js";
 
-
-const taskModel = new TaskModel();
+const END_POINT = 'https://690ccfa4a6d92d83e84f82fb.mockapi.io/'
+const taskModel = new TaskModel(
+    new TasksApiService(END_POINT)
+);
 const bodyContainer= document.querySelector('.body');
 const mainContainer= document.querySelector('.main-container');
 
