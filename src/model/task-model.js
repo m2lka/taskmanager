@@ -11,7 +11,7 @@ export default class TaskModel extends Observable {
         super();
         this.#taskApiService = taskApiService;
         this.#taskApiService.tasks.then(tasks => {
-            console.log(tasks);
+    
         })
     }
 
